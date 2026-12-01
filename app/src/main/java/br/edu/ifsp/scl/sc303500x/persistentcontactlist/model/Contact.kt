@@ -4,6 +4,7 @@ import android.os.Parcelable
 import kotlinx.parcelize.Parcelize
 
 @Parcelize
+@Entity (tableName = "contact")
 data class Contact(
     val id: Int = INVALID_CONTACT_ID,
     val name: String = "",
