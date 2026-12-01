@@ -12,7 +12,7 @@ import androidx.compose.ui.Modifier
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
-import br.edu.ifsp.scl.sc303500x.persistentcontactlist.model.Contact
+import br.edu.ifsp.scl.sc303500x.persistentcontactlist.model.entity.Contact
 import br.edu.ifsp.scl.sc303500x.persistentcontactlist.model.Operation
 import br.edu.ifsp.scl.sc303500x.persistentcontactlist.navigation.MainNavHost
 import br.edu.ifsp.scl.sc303500x.persistentcontactlist.navigation.Screen
