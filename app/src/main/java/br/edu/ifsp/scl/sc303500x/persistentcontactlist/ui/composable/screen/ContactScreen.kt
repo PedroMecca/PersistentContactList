@@ -76,13 +76,7 @@ fun ContactScreenPreview() {
     PersistentContactListTheme {
         Surface {
             ContactScreen(
-                contact = Contact(
-                    id = 0,
-                    name = "Ana Souza",
-                    address = "Rua das Flores, 100",
-                    phone = "(16) 99999-0001",
-                    email = "ana@email.com"
-                ),
+                contact = Contact(),
                 operation = Operation.NEW_OR_EDIT
             ) { }
         }
