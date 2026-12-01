@@ -56,7 +56,9 @@ class ContactViewModel(application: Application) : AndroidViewModel(application)
     }
 
     fun removeContact(contact: Contact) {
-        _contactList.update { list -> list.filterNot { it.id == contact.id } }
-        ContactRepository.removeContact(contact)
+        viewModelScope.launch (Dispatchers.IO){
+            _contactList.update { list -> list.filterNot { it.id == contact.id } }
+            ContactRepository.removeContact(contact)
+        }
     }
 }
